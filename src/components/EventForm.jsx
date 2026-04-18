@@ -27,7 +27,6 @@ const EventForm = ({ dispatch }) => {
       payload: {
         ...event,
         id: `local-${Date.now()}`,
-        isLocal: true,
       },
     });
 
